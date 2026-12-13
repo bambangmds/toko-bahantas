@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0f172a" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Bahan Tas" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="alternate icon" href="/favicon.ico" />
+    <title>Toko Bahan Tas - Dashboard &amp; Kasir Bahan Pembuatan Tas</title>
+    <meta name="description" content="Sistem manajemen Toko Bahan Tas terpadu dengan POS penjualan, pembelian supplier, kontrol stok bahan dan aksesoris tas, serta laporan laba rugi otomatis." />
+    <meta property="og:title" content="Toko Bahan Tas - Dashboard &amp; Kasir Bahan Pembuatan Tas" />
+    <meta property="og:description" content="Sistem manajemen Toko Bahan Tas terpadu dengan POS penjualan, pembelian supplier, kontrol stok bahan dan aksesoris tas, serta laporan laba rugi otomatis." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>
+      (function() {
+        function isViteWsError(err, msg) {
+          var s = (msg || '') + ' ' + (err && (err.message || err.stack || '' + err) || '');
+          return s.indexOf('WebSocket') !== -1 ||
+                 s.indexOf('createWebSocketModuleRunnerTransport') !== -1 ||
+                 s.indexOf('@vite/client') !== -1 ||
+                 s.indexOf('failed to connect to websocket') !== -1;
+        }
+        var origConsoleError = console.error;
+        console.error = function() {
+          for (var i = 0; i < arguments.length; i++) {
+            var arg = arguments[i];
+            if (isViteWsError(arg, typeof arg === 'string' ? arg : '')) {
+              return;
+            }
+          }
+          return origConsoleError.apply(console, arguments);
+        };
+        window.addEventListener('error', function(e) {
+          if (isViteWsError(e.error, e.message) || (e.filename && e.filename.indexOf('@vite/client') !== -1)) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            return true;
+          }
+        }, true);
+        window.addEventListener('unhandledrejection', function(e) {
+          var r = e.reason;
+          if (isViteWsError(r, typeof r === 'string' ? r : (r && r.message))) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            return true;
+          }
+        }, true);
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 font-sans antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+

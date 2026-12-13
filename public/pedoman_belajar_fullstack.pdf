@@ -1,0 +1,592 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 8026
+>>
+stream
+0.5670000000000001 w
+0 G
+0.06 0.09 0.16 rg
+0. 841.8899999999999864 595.2799999999999727 -68.031496062992133 re
+f
+BT
+/F2 13.5 Tf
+15.5249999999999986 TL
+0.984 0.749 0.141 rg
+45.354330708661422 810.7088976377953031 Td
+(PEDOMAN BELAJAR FULL-STACK) Tj
+ET
+BT
+/F1 9 Tf
+10.3499999999999996 TL
+0.886 0.91 0.941 rg
+45.354330708661422 792.2837007874015853 Td
+(JavaScript \(ES6+\), TypeScript, Node.js/Express, React, Tailwind CSS & Vite) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+45.354330708661422 748.346692913385823 Td
+(Karena Anda sudah cukup menguasai MySQL, proses belajar ke stack ini akan jauh lebih cepat karena Anda sudah) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+45.354330708661422 735.3073228346456744 Td
+(paham logika data dan relasi tabel. Anda tinggal mempelajari cara mengambil data MySQL tersebut lewat API dan) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+45.354330708661422 722.2679527559055259 Td
+(menampilkannya ke antarmuka web.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+45.354330708661422 704.9766141732283131 Td
+(Berikut urutan belajar beserta rekomendasi sumbernya:) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.706 0.325 0.035 rg
+45.354330708661422 679.1813385826770855 Td
+(1. Urutan Belajar yang Disarankan) Tj
+ET
+0.85 0.47 0.02 RG
+1.1338582677165356 w
+45.354330708661422 673.5120472440944468 m
+549.9256692913385223 673.5120472440944468 l
+S
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.09 0.165 rg
+45.354330708661422 657.9214960629921052 Td
+(1\) JavaScript Modern \(ES6+\) - Fondasi Utama) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 643.748267716535338 Td
+(- Variabel \(const / let\), fungsi panah \(=>\), destructuring, dan spread operator \(...\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 626.4569291338582389 Td
+(- Manipulasi array \(map, filter, reduce - sering dipakai untuk hitung total nota & filter barang\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 609.1655905511811397 Td
+(- Asynchronous JavaScript: async / await serta fetch\(\) untuk memanggil API.) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.09 0.165 rg
+45.354330708661422 591.8742519685039269 Td
+(2\) TypeScript) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 577.7010236220471597 Td
+(- Tipe data dasar \(string, number, boolean\), tipe opsional \(?\), dan union type.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 560.4096850393700606 Td
+(- interface & type untuk mendefinisikan struktur data \(seperti Product atau SaleTransaction\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 543.1183464566929615 Td
+(- Cara membaca dan memperbaiki pesan error dari compiler TypeScript \(tsc\).) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.09 0.165 rg
+45.354330708661422 525.8270078740158624 Td
+(3\) Node.js + Express \(Sisi Backend / API\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 511.6537795275590952 Td
+(Bagian ini akan paling cepat Anda kuasai karena nyambung langsung dengan MySQL:) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 494.3624409448819392 Td
+(- Membuat route REST API \(app.get, app.post, app.put, app.delete\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 477.0711023622047833 Td
+(- Membaca data request \(req.body, req.params\) dan mengirim response JSON + status HTTP \(200, 400, 409, 500\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 459.7797637795276273 Td
+(- Menjalankan query dan transaksi SQL \(BEGIN, COMMIT, ROLLBACK\) menggunakan mysql2/promise.) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.09 0.165 rg
+45.354330708661422 442.4884251968504714 Td
+(4\) React \(Sisi Frontend / Tampilan\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 428.315196850393761 Td
+(- Komponen fungsional, props, dan JSX.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 411.0238582677166619 Td
+(- Hook useState \(mengelola form, modal, filter, keranjang kasir\) dan useEffect \(memuat data API\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 393.7325196850395059 Td
+(- Rendering daftar/tabel dari array data menggunakan .map\(\).) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.09 0.165 rg
+45.354330708661422 376.44118110236235 Td
+(5\) Tailwind CSS & Vite) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 362.2679527559056396 Td
+(- Tailwind CSS: kuasai utility classes dasar \(flex, grid, p-*, m-*, text-*, bg-*, border, dark:*\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 344.9766141732284837 Td
+(- Vite: pahami vite.config.ts, variabel lingkungan \(VITE_*\), dan perintah npm run build.) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.706 0.325 0.035 rg
+45.354330708661422 319.1813385826773128 Td
+(2. Rekomendasi Sumber Belajar) Tj
+ET
+0.85 0.47 0.02 RG
+1.1338582677165356 w
+45.354330708661422 313.5120472440946173 m
+549.9256692913385223 313.5120472440946173 l
+S
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.09 0.165 rg
+45.354330708661422 297.9214960629923326 Td
+(A. Dokumentasi & Panduan Resmi \(Gratis, Paling Akurat\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 283.7482677165355653 Td
+(- JavaScript: https://javascript.info \(rapi dari dasar hingga async/await\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 266.4569291338584662 Td
+(- TypeScript: https://www.typescriptlang.org/docs \(TypeScript for JS Programmers & Handbook\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 249.1655905511812534 Td
+(- React: https://react.dev/learn \(panduan resmi berbasis Hooks dengan latihan interaktif\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 231.8742519685041543 Td
+(- Express \(Node.js\): https://expressjs.com \(bagian Getting Started & Routing\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 214.5829133858269415 Td
+(- Tailwind CSS: https://tailwindcss.com/docs \(referensi cepat class layout & warna\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 197.2915748031498424 Td
+(- Vite: https://vite.dev/guide \(memahami cara kerja dev server & build\)) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.09 0.165 rg
+45.354330708661422 180.0002362204726296 Td
+(B. Referensi Berbahasa Indonesia \(YouTube\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 165.8270078740159761 Td
+(- Web Programming UNPAS \(Sandhika Galih\): JavaScript dasar/lanjutan, Tailwind CSS, dan React.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 148.535669291338877 Td
+(- Programmer Zaman Now \(Eko Kurniawan Khannedy\): Node.js, TypeScript, dan REST API.) Tj
+ET
+BT
+/F2 10.5 Tf
+12.0749999999999993 TL
+0.059 0.09 0.165 rg
+45.354330708661422 131.2443307086616642 Td
+(C. Latihan Terstruktur \(Gratis\)) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 117.0711023622050106 Td
+(- freeCodeCamp \(https://www.freecodecamp.org\) dan The Odin Project \(https://www.theodinproject.com\).) Tj
+ET
+BT
+/F2 12 Tf
+13.7999999999999989 TL
+0.706 0.325 0.035 rg
+45.354330708661422 91.275826771653783 Td
+(3. Cara Belajar Paling Cepat Memakai Aplikasi Ini) Tj
+ET
+0.85 0.47 0.02 RG
+1.1338582677165356 w
+45.354330708661422 85.6065354330710591 m
+549.9256692913385223 85.6065354330710591 l
+S
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+45.354330708661422 70.015984251968689 Td
+(Daripada belajar teori terlalu lama, lacak 1 alur fitur utuh di proyek ini sebagai studi kasus nyata:) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 859
+>>
+stream
+1.1338582677165356 w
+0.85 0.47 0.02 RG
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 790.8663779527558972 Td
+(1. Lihat struktur tabelnya di MySQL \(misalnya tabel products atau product_categories\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 773.5750393700786844 Td
+(2. Lihat bagaimana Express + TypeScript membungkus query SQL menjadi endpoint JSON \(/api/...\).) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 756.2837007874015853 Td
+(3. Lihat bagaimana frontend memanggil endpoint lewat fetch\(\) dan menyimpannya ke useState di React.) Tj
+ET
+BT
+/F1 9.5 Tf
+10.9249999999999989 TL
+0.2 0.255 0.333 rg
+53.8582677165354369 738.9923622047243725 Td
+(4. Coba ubah hal kecil \(misalnya menambah 1 kolom dari MySQL sampai tampil di form & tabel React\).) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R ]
+/Count 2
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+9 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+10 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+11 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+12 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+/F4 10 0 R
+/F5 11 0 R
+/F6 12 0 R
+/F7 13 0 R
+/F8 14 0 R
+/F9 15 0 R
+/F10 16 0 R
+/F11 17 0 R
+/F12 18 0 R
+/F13 19 0 R
+/F14 20 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+21 0 obj
+<<
+/Producer (jsPDF 4.2.1)
+/CreationDate (D:20261118073121-00'00')
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 23
+0000000000 65535 f 
+0000009277 00000 n 
+0000011102 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000008230 00000 n 
+0000008367 00000 n 
+0000009340 00000 n 
+0000009465 00000 n 
+0000009595 00000 n 
+0000009728 00000 n 
+0000009866 00000 n 
+0000009990 00000 n 
+0000010119 00000 n 
+0000010251 00000 n 
+0000010387 00000 n 
+0000010515 00000 n 
+0000010642 00000 n 
+0000010771 00000 n 
+0000010904 00000 n 
+0000011006 00000 n 
+0000011352 00000 n 
+0000011438 00000 n 
+trailer
+<<
+/Size 23
+/Root 22 0 R
+/Info 21 0 R
+/ID [ <B9661F32A11DDCAD6579986784E60EDB> <B9661F32A11DDCAD6579986784E60EDB> ]
+>>
+startxref
+11542
+%%EOF

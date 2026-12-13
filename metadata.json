@@ -1,0 +1,8 @@
+{
+  "name": "App-Toko Bahan Tas-01",
+  "description": "Aplikasi, siap ditambahkan fitur Inventaris ",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

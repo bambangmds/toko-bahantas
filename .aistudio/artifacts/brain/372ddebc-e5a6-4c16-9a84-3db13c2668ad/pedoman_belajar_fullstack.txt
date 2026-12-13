@@ -1,0 +1,93 @@
+PEDOMAN BELAJAR FULL-STACK (JAVASCRIPT, TYPESCRIPT, EXPRESS, REACT, TAILWIND CSS, & VITE)
+==========================================================================================
+
+Karena Anda sudah cukup menguasai MySQL, proses belajar ke stack ini akan jauh lebih cepat
+karena Anda sudah paham logika data dan relasi tabel. Anda tinggal mempelajari cara mengambil
+data MySQL tersebut lewat API dan menampilkannya ke antarmuka web.
+
+Berikut urutan belajar beserta rekomendasi sumbernya:
+
+
+1. URUTAN BELAJAR YANG DISARANKAN
+---------------------------------
+
+1) JavaScript Modern (ES6+) — Fondasi Utama
+   Fokus pada:
+   - Variabel (const / let)
+   - Fungsi panah / arrow function (=>)
+   - Manipulasi array (map, filter, reduce — sangat sering dipakai untuk hitung total nota & filter barang)
+   - Destructuring dan spread operator (...)
+   - Asynchronous JavaScript: async / await serta fetch() untuk memanggil API
+
+2) TypeScript
+   Fokus pada:
+   - Tipe data dasar (string, number, boolean)
+   - interface & type (untuk mendefinisikan bentuk data seperti Product atau SaleTransaction)
+   - Tipe opsional (?) dan union type
+   - Cara membaca dan memperbaiki pesan error dari compiler TypeScript (tsc)
+
+3) Node.js + Express (Sisi Backend / API)
+   Bagian ini akan paling cepat Anda kuasai karena nyambung langsung dengan MySQL.
+   Fokus pada:
+   - Membuat route REST API (app.get, app.post, app.put, app.delete)
+   - Membaca data request (req.body, req.params, req.query)
+   - Mengembalikan response JSON dan status HTTP (200, 400, 404, 409, 500)
+   - Menjalankan query dan transaksi SQL (BEGIN, COMMIT, ROLLBACK) menggunakan mysql2/promise
+
+4) React (Sisi Frontend / Tampilan)
+   Fokus pada:
+   - Komponen fungsional & props
+   - JSX (menulis struktur UI di dalam TypeScript/JavaScript)
+   - Hook useState (mengelola input form, modal, filter, dan keranjang kasir)
+   - Hook useEffect (memuat data dari API saat halaman dibuka)
+   - Rendering daftar/tabel dari array data menggunakan .map()
+
+5) Tailwind CSS & Vite
+   - Tailwind CSS:
+     Cukup kuasai konsep utility classes dasar (flex, grid, p-*, m-*, text-*, bg-*, border, dark:*)
+     tanpa perlu menghafal semuanya.
+   - Vite:
+     Pahami peran vite.config.ts, variabel lingkungan (VITE_*), dan perintah "npm run build"
+     untuk menghasilkan berkas produksi (dist/).
+
+
+2. REKOMENDASI SUMBER BELAJAR
+-----------------------------
+
+A. Dokumentasi & Panduan Resmi (Gratis, Paling Akurat)
+   - JavaScript    : https://javascript.info
+     (Penjelasan paling rapi dari dasar hingga async/await)
+   - TypeScript    : https://www.typescriptlang.org/docs
+     (Mulai dari bagian "TypeScript for JS Programmers" dan "The TypeScript Handbook")
+   - React         : https://react.dev/learn
+     (Panduan resmi React modern berbasis Hooks dengan latihan interaktif langsung di browser)
+   - Express       : https://expressjs.com
+     (Bagian "Getting Started" dan "Routing")
+   - Tailwind CSS  : https://tailwindcss.com/docs
+     (Sangat nyaman dijadikan referensi cepat saat mengatur layout dan warna)
+   - Vite          : https://vite.dev/guide
+     (Ringkas untuk memahami cara kerja dev server dan build)
+
+B. Referensi Berbahasa Indonesia (Video / Playlist YouTube)
+   - Web Programming UNPAS (Sandhika Galih)
+     Sangat bagus untuk JavaScript dasar/lanjutan, Tailwind CSS, dan React.
+   - Programmer Zaman Now (Eko Kurniawan Khannedy)
+     Sangat terstruktur untuk Node.js, TypeScript, dan REST API.
+
+C. Latihan Terstruktur (Gratis)
+   - freeCodeCamp     : https://www.freecodecamp.org
+   - The Odin Project : https://www.theodinproject.com
+   Cocok jika ingin belajar sambil mengerjakan proyek langkah demi langkah.
+
+
+3. CARA BELAJAR PALING CEPAT MEMAKAI APLIKASI INI
+-------------------------------------------------
+
+Daripada belajar teori terlalu lama, Anda bisa melacak 1 alur fitur utuh di proyek ini
+sebagai studi kasus nyata:
+
+1. Lihat struktur tabelnya di MySQL (misalnya tabel products atau product_categories).
+2. Lihat bagaimana Express + TypeScript membungkus query SQL menjadi endpoint JSON (/api/...) di server.
+3. Lihat bagaimana frontend memanggil endpoint itu lewat fetch() dan menyimpannya ke useState di React.
+4. Coba ubah hal kecil (misalnya menambah 1 kolom baru dari tabel MySQL sampai tampil di form dan tabel React)
+   untuk langsung menguasai alur full-stack-nya.
